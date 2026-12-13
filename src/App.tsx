@@ -203,7 +203,7 @@ export default function App() {
         <div className="search-bar">
           <input
             type="text"
-            placeholder="Search coloring pages (e.g., Fox, Owl)..."
+            placeholder="Search coloring pages (e.g., forest, home)..."
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
           />
